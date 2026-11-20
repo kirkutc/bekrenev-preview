@@ -130,8 +130,8 @@ function initDirectoryPreview() {
     },
     animation: {
       img: './assets/work-textile.jpg',
-      tag: '05 / МУЛЬТФИЛЬМЫ И МЕДИА',
-      caption: 'Авторская анимация, 3D-среды (Blender, ZBrush) и WebAR-инсталляции.',
+      tag: '05 / МУЛЬТФИЛЬМЫ И МЕДИА · ТСХР',
+      caption: 'Член ТСХР (секция мультимедиа): авторская анимация, 3D-среды (Blender, ZBrush) и WebAR.',
     },
   };
 
