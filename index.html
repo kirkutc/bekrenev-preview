@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BEKRENEV — Выпуск 01: Скульптура, костюмы, сцена, медиа</title>
+  <meta name="description" content="Мастерская и монография Сергея Бекренева. Скульптура, костюмы и текстиль, оформление сцен, картины и мультфильмы." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body data-page="home">
+  <!-- Editorial Top Masthead (GQ Issue Header) -->
+  <header class="masthead" id="top">
+    <div class="masthead__inner">
+      <a href="#top" class="masthead__brand">BEKRENEV</a>
+      <span class="masthead__issue mono">ВЫПУСК № 01 &nbsp;/&nbsp; ПЕРСОНАЖ, МОНУМЕНТАЛКА И ВОЗДУХ</span>
+      <nav class="masthead__nav" aria-label="Основная навигация">
+        <a href="#index-directions">Направления</a>
+        <a href="#spreads">Метод</a>
+        <a href="#atelier">Мастерская</a>
+        <a href="#cv">CV</a>
+        <a href="#contact">Контакт</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO: GQ Magazine Cover -->
+    <section class="cover">
+      <div class="container">
+        <div class="cover__meta-row mono gs-reveal">
+          <span>МОСКВА &bull; АРТ-РЕЗИДЕНЦИИ И ПРОЕКТЫ</span>
+          <span>16+ ЛЕТ ПРАКТИКИ</span>
+          <span>5 НАПРАВЛЕНИЙ МАСТЕРСКОЙ</span>
+        </div>
+
+        <h1 class="cover__title gs-reveal">
+          <span>БЕКРЕНЕВ</span>
+          <span class="cover__title-sub">Персонаж, монументальность и воздух</span>
+        </h1>
+
+        <div class="cover__grid">
+          <div class="cover__editorial gs-reveal">
+            <p class="cover__kicker mono">01 / COVER STORY</p>
+            <blockquote class="cover__quote">
+              «Пространство как трёхмерный холст: тектоника камня, пластика ткани и&nbsp;живой свет».
+            </blockquote>
+            <p class="cover__lead">
+              Мультидисциплинарный художник, сценограф и&nbsp;художник по&nbsp;ткани 7&nbsp;разряда. Мастерская объединяет монументальную скульптуру, авторский костюм, оформление сцен, живопись и&nbsp;анимацию в&nbsp;единый художественный язык.
+            </p>
+
+            <div class="cover__actions">
+              <a href="#index-directions" class="btn btn--primary">Содержание выпуска (5 глав)</a>
+              <a href="./assets/Sergey_Bekrenev_CV.pdf" target="_blank" rel="noopener" class="btn btn--ghost">CV / PDF</a>
+            </div>
+
+            <div class="cover__rubrics mono">
+              <span>В НОМЕРЕ:</span>
+              <a href="./directions/sculpture.html">01 СКУЛЬПТУРА</a>
+              <a href="./directions/costumes.html">02 КОСТЮМЫ</a>
+              <a href="./directions/scenography.html">03 СЦЕНА</a>
+              <a href="./directions/paintings.html">04 КАРТИНЫ</a>
+              <a href="./directions/animation.html">05 МУЛЬТФИЛЬМЫ</a>
+            </div>
+          </div>
+
+          <figure class="cover__figure gs-reveal">
+            <div class="cover__frame" data-parallax>
+              <img
+                src="./assets/hero-artist.jpg"
+                alt="Портрет Сергея Бекренева в светлой мастерской рядом с монументальной скульптурой"
+                loading="eager"
+              />
+            </div>
+            <figcaption class="cover__caption mono">
+              <span>ФИГ. 01 — СЕРГЕЙ БЕКРЕНЕВ В МАСТЕРСКОЙ (МАКЕТНЫЙ КАДР)</span>
+              <span>GQ / ARCHITECTURAL EDITORIAL</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- GQ ISSUE CONTENTS: Interactive Directory of All 5 Directions -->
+    <section class="directory" id="index-directions">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <div>
+            <p class="mono section-header__eyebrow">02 / ОГЛАВЛЕНИЕ МАСТЕРСКОЙ</p>
+            <h2 class="section-header__title">Пять направлений практики</h2>
+          </div>
+          <p class="section-header__note mono">
+            ВЫБЕРИТЕ ГЛАВУ ДЛЯ ПЕРЕХОДА В ГАЛЕРЕЮ НАПРАВЛЕНИЯ
+          </p>
+        </div>
+
+        <div class="directory__layout">
+          <!-- Left: Editorial Numbered List -->
+          <div class="directory__list" id="directoryList">
+            <a href="./directions/sculpture.html" class="dir-row is-active" data-dir="sculpture">
+              <div class="dir-row__num mono">01</div>
+              <div class="dir-row__body">
+                <div class="dir-row__top">
+                  <h3 class="dir-row__title">Скульптура и New Media</h3>
+                  <span class="dir-row__arrow mono">ОТКРЫТЬ ГАЛЕРЕЮ &rarr;</span>
+                </div>
+                <p class="dir-row__desc">Прямое высекание из мрамора и известняка, световые lightbox-системы, голограммы и WebAR.</p>
+                <span class="dir-row__meta mono">04 РАБОТЫ &bull; 2020–2026</span>
+              </div>
+            </a>
+
+            <a href="./directions/costumes.html" class="dir-row" data-dir="costume">
+              <div class="dir-row__num mono">02</div>
+              <div class="dir-row__body">
+                <div class="dir-row__top">
+                  <h3 class="dir-row__title">Костюмы и текстиль</h3>
+                  <span class="dir-row__arrow mono">ОТКРЫТЬ ГАЛЕРЕЮ &rarr;</span>
+                </div>
+                <p class="dir-row__desc">Художник по ткани 7 разряда: концептуальная одежда, сценический костюм, вытравка и окрашивание.</p>
+                <span class="dir-row__meta mono">04 РАБОТЫ &bull; 7 РАЗРЯД</span>
+              </div>
+            </a>
+
+            <a href="./directions/scenography.html" class="dir-row" data-dir="scenography">
+              <div class="dir-row__num mono">03</div>
+              <div class="dir-row__body">
+                <div class="dir-row__top">
+                  <h3 class="dir-row__title">Оформление сцен и кино</h3>
+                  <span class="dir-row__arrow mono">ОТКРЫТЬ ГАЛЕРЕЮ &rarr;</span>
+                </div>
+                <p class="dir-row__desc">Сценография, выставочная архитектура ТСХР («Мастерская новатора»), бутафория и Production Design.</p>
+                <span class="dir-row__meta mono">03 ПРОЕКТА &bull; 16+ ЛЕТ ОПЫТА</span>
+              </div>
+            </a>
+
+            <a href="./directions/paintings.html" class="dir-row" data-dir="painting">
+              <div class="dir-row__num mono">04</div>
+              <div class="dir-row__body">
+                <div class="dir-row__top">
+                  <h3 class="dir-row__title">Картины и рельефы</h3>
+                  <span class="dir-row__arrow mono">ОТКРЫТЬ ГАЛЕРЕЮ &rarr;</span>
+                </div>
+                <p class="dir-row__desc">Монументальная живопись, ручное формирование сложных природных текстур из композитов.</p>
+                <span class="dir-row__meta mono">03 РАБОТЫ &bull; АВТОРСКАЯ ТЕХНИКА</span>
+              </div>
+            </a>
+
+            <a href="./directions/animation.html" class="dir-row" data-dir="animation">
+              <div class="dir-row__num mono">05</div>
+              <div class="dir-row__body">
+                <div class="dir-row__top">
+                  <h3 class="dir-row__title">Мультфильмы и медиа</h3>
+                  <span class="dir-row__arrow mono">ОТКРЫТЬ ГАЛЕРЕЮ &rarr;</span>
+                </div>
+                <p class="dir-row__desc">Авторская анимация, 3D-проектирование в Blender / ZBrush, видео-арт и многоканальный звук.</p>
+                <span class="dir-row__meta mono">03 ПРОЕКТА &bull; ВИДЕО / 3D / AR</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Right: Live Sticky Magazine Preview Frame -->
+          <aside class="directory__preview" aria-live="polite">
+            <div class="preview-card">
+              <div class="preview-card__img-wrap">
+                <img id="previewImg" src="./assets/work-sculpture.jpg" alt="Превью выбранного направления" />
+              </div>
+              <div class="preview-card__footer">
+                <span id="previewTag" class="mono">01 / СКУЛЬПТУРА И NEW MEDIA</span>
+                <p id="previewCaption">«Рождение искусственного разума» — камень, свет и интерактивная среда.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SELECTED FEATURED SPREADS -->
+    <section class="works" id="spreads">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <div>
+            <p class="mono section-header__eyebrow">03 / МЕТОД И КОНТРАСТ</p>
+            <h2 class="section-header__title">Масса &harr; Воздух</h2>
+          </div>
+          <p class="section-header__note mono">
+            ВИЗУАЛЬНАЯ ДРАМАТУРГИЯ
+          </p>
+        </div>
+
+        <article class="spread spread--right gs-reveal">
+          <div class="spread__media">
+            <div class="spread__img-wrap" data-parallax>
+              <img
+                src="./assets/work-scenography.jpg"
+                alt="Монументальная архитектура пространства и масштаб фигур"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="spread__content">
+            <div class="spread__index mono">ПРОСТРАНСТВО / МОНУМЕНТАЛЬНОСТЬ</div>
+            <h3 class="spread__title">Архитектура как трёхмерный холст</h3>
+            <p class="spread__desc">
+              В основе практики — столкновение тяжёлой каменной или бетонной массы с открытым воздухом и мягкой пластикой ткани. Человек внутри такой среды чувствует масштаб, но не теряет тактильного контакта с материалом.
+            </p>
+            <a href="./directions/scenography.html" class="spread__link mono">Смотреть галерею сценографии &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- TERRACOTTA MONOCHROME INTERLUDE -->
+    <section class="interlude" id="atelier">
+      <div class="container">
+        <div class="interlude__top mono gs-reveal">
+          <span>04 / МАСТЕРСКАЯ И РЕЗИДЕНЦИИ</span>
+          <span>ТСХР &bull; СЕКЦИЯ МУЛЬТИМЕДИА</span>
+        </div>
+        <div class="interlude__main gs-reveal">
+          <h2 class="interlude__title">
+            Открыт к&nbsp;международным арт-резиденциям, выставочным проектам и&nbsp;сложной пространственной застройке.
+          </h2>
+          <div class="interlude__cols">
+            <p>
+              Мастерская объединяет скульптурное производство, лабораторию химической обработки текстиля, 3D-проектирование и анимацию. Все пять направлений доступны в отдельных галереях.
+            </p>
+            <div class="interlude__badges mono">
+              <a href="./directions/sculpture.html">01. СКУЛЬПТУРА И NEW MEDIA &rarr;</a>
+              <a href="./directions/costumes.html">02. КОСТЮМЫ И ТЕКСТИЛЬ &rarr;</a>
+              <a href="./directions/scenography.html">03. ОФОРМЛЕНИЕ СЦЕН И КИНО &rarr;</a>
+              <a href="./directions/paintings.html">04. КАРТИНЫ И РЕЛЬЕФЫ &rarr;</a>
+              <a href="./directions/animation.html">05. МУЛЬТФИЛЬМЫ И МЕДИА &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV & CREDENTIALS -->
+    <section class="cv" id="cv">
+      <div class="container">
+        <div class="section-header gs-reveal">
+          <div>
+            <p class="mono section-header__eyebrow">05 / CURRICULUM VITAE</p>
+            <h2 class="section-header__title">Опыт и квалификация</h2>
+          </div>
+          <a href="./assets/Sergey_Bekrenev_CV.pdf" target="_blank" rel="noopener" class="btn btn--ghost">
+            Скачать полное CV (PDF) &rarr;
+          </a>
+        </div>
+
+        <div class="cv__table">
+          <div class="cv__row gs-reveal">
+            <div class="cv__period mono">2010 — НАСТ. ВРЕМЯ</div>
+            <div class="cv__role">Художник-постановщик / Сценограф / Выставочный архитектор</div>
+            <div class="cv__detail">Проектирование и реализация пространственных решений для выставок, театров и кино. Застройка и кураторство проектов ТСХР, включая «Мастерскую новатора».</div>
+          </div>
+          <div class="cv__row gs-reveal">
+            <div class="cv__period mono">2020 — НАСТ. ВРЕМЯ</div>
+            <div class="cv__role">Скульптор / Художник новых медиа</div>
+            <div class="cv__detail">Интерактивные скульптуры («Рождение искусственного разума»), прямое высекание из камня, композитные рельефы, анимация, свет и звук.</div>
+          </div>
+          <div class="cv__row gs-reveal">
+            <div class="cv__period mono">2022 — НАСТ. ВРЕМЯ</div>
+            <div class="cv__role">Художник по ткани / Дизайнер одежды / Фактурщик</div>
+            <div class="cv__detail">Авторские серии одежды, костюмы и масштабные текстильные инсталляции. Полный цикл колорирования, вытравки и термической деформации.</div>
+          </div>
+          <div class="cv__row gs-reveal">
+            <div class="cv__period mono">КВАЛИФИКАЦИЯ</div>
+            <div class="cv__role">Художник по ткани (высший 7 разряд) &bull; Член ТСХР</div>
+            <div class="cv__detail">УЦ «Техстандарт», Home Digital School, Техноград (ВДНХ). Междисциплинарная база в нейробиологии, теории систем и истории искусства.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER / CONTACT -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <p class="mono footer__eyebrow">06 / КОНТАКТ И ЗАПРОСЫ</p>
+          <h2 class="footer__title">Сергей Бекренев</h2>
+          <p class="footer__sub">Москва &bull; Готов к релокации, международным проектам и арт-резиденциям.</p>
+        </div>
+        <div class="footer__links mono">
+          <a href="mailto:hello@bekrenev.studio">HELLO@BEKRENEV.STUDIO</a>
+          <a href="./assets/Sergey_Bekrenev_CV.pdf" target="_blank" rel="noopener">СКАЧАТЬ CV (PDF)</a>
+          <span>TELEGRAM / INSTAGRAM — ПО ЗАПРОСУ</span>
+        </div>
+      </div>
+      <div class="footer__bottom mono">
+        <span>&copy; 2026 СЕРГЕЙ БЕКРЕНЕВ</span>
+        <span>GQ / ARCHITECTURAL EDITORIAL PROTOTYPE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP Core + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./data/directions.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>

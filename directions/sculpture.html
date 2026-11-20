@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>01 / Скульптура и New Media — Сергей Бекренев</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Golos+Text:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body data-page="direction" data-direction="sculpture">
+  <header class="masthead">
+    <div class="masthead__inner">
+      <a href="../index.html" class="masthead__brand">BEKRENEV</a>
+      <span class="masthead__issue mono">ГЛАВА 01 &nbsp;/&nbsp; СКУЛЬПТУРА И NEW MEDIA</span>
+      <nav class="masthead__nav" aria-label="Навигация по направлениям">
+        <a href="./sculpture.html" class="is-current">Скульптура</a>
+        <a href="./costumes.html">Костюмы</a>
+        <a href="./scenography.html">Сцена</a>
+        <a href="./paintings.html">Картины</a>
+        <a href="./animation.html">Мультфильмы</a>
+      </nav>
+      <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+  <main id="directionRoot"></main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__bottom mono">
+        <a href="../index.html">&larr; НА ГЛАВНУЮ (ОБЛОЖКА ВЫПУСКА)</a>
+        <span>&copy; 2026 СЕРГЕЙ БЕКРЕНЕВ</span>
+      </div>
+    </div>
+  </footer>
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <div class="lightbox__shell">
+      <header class="lightbox__header mono">
+        <span id="lightboxCategory">ГАЛЕРЕЯ</span>
+        <span id="lightboxCounter">01 / 04</span>
+        <button class="lightbox__close mono" type="button" data-close-lightbox>ЗАКРЫТЬ [ESC]</button>
+      </header>
+      <div class="lightbox__body">
+        <div class="lightbox__stage">
+          <img id="lightboxImage" src="" alt="" />
+          <div class="lightbox__controls">
+            <button class="lightbox__nav mono" id="lightboxPrev" type="button">&larr; НАЗАД</button>
+            <button class="lightbox__nav mono" id="lightboxNext" type="button">ВПЕРЁД &rarr;</button>
+          </div>
+        </div>
+        <aside class="lightbox__info">
+          <p class="lightbox__eyebrow mono" id="lightboxYear"></p>
+          <h2 class="lightbox__title" id="lightboxTitle"></h2>
+          <p class="lightbox__caption" id="lightboxCaption"></p>
+          <dl class="lightbox__specs mono" id="lightboxSpecs"></dl>
+          <div class="lightbox__thumbs" id="lightboxThumbs"></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/Flip.min.js"></script>
+  <script src="../data/directions.js"></script>
+  <script src="../main.js"></script>
+</body>
+</html>
