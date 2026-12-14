@@ -231,18 +231,13 @@ function initHeaderScroll() {
 function initMediaProtection() {
   document.body.classList.add('preview-protected');
 
-  // Subtle repeating diagonal watermark & preview badge (removable after deposit)
-  if (!document.getElementById('previewWatermark')) {
-    const wm = document.createElement('div');
-    wm.id = 'previewWatermark';
-    wm.className = 'preview-watermark';
-    wm.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(wm);
-
+  // Subtle corner demo tag only (no intrusive full-screen watermark)
+  if (!document.getElementById('previewRibbon')) {
     const ribbon = document.createElement('div');
+    ribbon.id = 'previewRibbon';
     ribbon.className = 'preview-ribbon';
     ribbon.setAttribute('aria-hidden', 'true');
-    ribbon.textContent = 'PREVIEW · DEMO BUILD';
+    ribbon.textContent = 'preview';
     document.body.appendChild(ribbon);
   }
 

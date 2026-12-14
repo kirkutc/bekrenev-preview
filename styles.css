@@ -1998,26 +1998,17 @@ body.preview-protected select {
   -webkit-user-select: text;
 }
 
-.preview-watermark {
-  position: fixed;
-  inset: 0;
-  z-index: 990;
-  pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='340' height='220' viewBox='0 0 340 220'%3E%3Ctext x='170' y='110' fill='%232A160E' fill-opacity='0.065' font-family='sans-serif' font-size='13' letter-spacing='3' text-anchor='middle' transform='rotate(-24 170 110)'%3EPREVIEW · NOT FOR PRODUCTION%3C/text%3E%3C/svg%3E");
-  background-repeat: repeat;
-}
-
 .preview-ribbon {
   position: fixed;
   left: 16px;
-  bottom: 16px;
+  bottom: 14px;
   z-index: 995;
   pointer-events: none;
-  padding: 6px 12px;
-  background: rgba(42, 22, 14, 0.84);
+  padding: 4px 10px;
+  background: rgba(42, 22, 14, 0.55);
   color: #FBF8F0;
   font-family: var(--font-sans);
-  font-size: 10px;
+  font-size: 9.5px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
