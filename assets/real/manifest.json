@@ -1,0 +1,537 @@
+{
+  "portraits": [
+    {
+      "file": "assets/real/portraits/portraits-01.jpg",
+      "w": 1600,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.42.58.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/portraits/portraits-02.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.43.34.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/portraits/portraits-03.jpg",
+      "w": 1600,
+      "h": 1066,
+      "orig": "photo_2026-12-02 20.43.39.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/portraits/portraits-04.jpg",
+      "w": 1066,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.43.41.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/portraits/portraits-05.jpg",
+      "w": 1280,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.43.43.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/portraits/portraits-06.jpg",
+      "w": 1600,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.43.45.jpeg",
+      "layout": "portrait"
+    }
+  ],
+  "decor": [
+    {
+      "file": "assets/real/decor/decor-01.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.37.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-02.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.39 (1).jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-03.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.39.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-04.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.40 (1).jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-05.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.40.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-06.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.41.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-07.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.42.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-08.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.43 (1).jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-09.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.43.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-10.jpg",
+      "w": 720,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.44.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-11.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.45.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-12.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.46 (1).jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-13.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.46.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-14.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.47.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-15.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.48.48.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-16.jpg",
+      "w": 720,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.49.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-17.jpg",
+      "w": 720,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.50.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-18.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.52.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-19.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.53.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-20.jpg",
+      "w": 1600,
+      "h": 903,
+      "orig": "photo_2026-12-02 20.48.54.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-21.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.55.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-22.jpg",
+      "w": 720,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.56.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-23.jpg",
+      "w": 1164,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.48.57.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-24.jpg",
+      "w": 1600,
+      "h": 1200,
+      "orig": "photo_2026-12-02 20.48.59.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-25.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.49.01.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-26.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.49.03.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-27.jpg",
+      "w": 1600,
+      "h": 1200,
+      "orig": "photo_2026-12-02 20.49.05.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-28.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.49.06.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/decor/decor-29.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.49.07.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/decor/decor-30.jpg",
+      "w": 1600,
+      "h": 1200,
+      "orig": "photo_2026-12-02 20.49.08.jpeg",
+      "layout": "wide"
+    }
+  ],
+  "clothes": [
+    {
+      "file": "assets/real/clothes/clothes-01.jpg",
+      "w": 1310,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.04.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-02.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.06.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-03.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.10.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-04.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.13.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-05.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.17.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-06.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.18.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-07.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.19.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-08.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.20.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-09.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.44.23.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-10.jpg",
+      "w": 1600,
+      "h": 1200,
+      "orig": "photo_2026-12-02 20.44.57.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/clothes/clothes-11.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.45.00.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-12.jpg",
+      "w": 1600,
+      "h": 1198,
+      "orig": "photo_2026-12-02 20.45.01.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/clothes/clothes-13.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.45.02 (1).jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/clothes/clothes-14.jpg",
+      "w": 1600,
+      "h": 1200,
+      "orig": "photo_2026-12-02 20.45.02.jpeg",
+      "layout": "wide"
+    }
+  ],
+  "art": [
+    {
+      "file": "assets/real/art/art-01.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.46.10.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/art/art-02.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.46.11.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/art/art-03.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.46.12.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/art/art-04.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.46.14.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/art/art-05.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.46.30.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/art/art-06-object.jpg",
+      "w": 1200,
+      "h": 1600,
+      "orig": "электро-мотоцикл.jpeg",
+      "layout": "portrait"
+    }
+  ],
+  "photo": [
+    {
+      "file": "assets/real/photo/photo-01.jpg",
+      "w": 1600,
+      "h": 1436,
+      "orig": "photo_2026-12-02 20.46.47.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/photo/photo-02.jpg",
+      "w": 1600,
+      "h": 1020,
+      "orig": "photo_2026-12-02 20.46.48.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-03.jpg",
+      "w": 1598,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.46.50.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/photo/photo-04.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.46.51.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-05.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.46.52.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/photo/photo-06.jpg",
+      "w": 1600,
+      "h": 1188,
+      "orig": "photo_2026-12-02 20.46.53.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-07.jpg",
+      "w": 1138,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.46.54.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/photo/photo-08.jpg",
+      "w": 1431,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.46.59.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/photo/photo-09.jpg",
+      "w": 1600,
+      "h": 1161,
+      "orig": "photo_2026-12-02 20.47.00.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-10.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.47.43.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/photo/photo-11.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.47.45.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-12.jpg",
+      "w": 900,
+      "h": 1600,
+      "orig": "photo_2026-12-02 20.47.46.jpeg",
+      "layout": "portrait"
+    },
+    {
+      "file": "assets/real/photo/photo-13.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.47.47.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-14.jpg",
+      "w": 1600,
+      "h": 900,
+      "orig": "photo_2026-12-02 20.47.48.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-15.jpg",
+      "w": 1600,
+      "h": 1066,
+      "orig": "photo_2026-12-02 20.47.52.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-16.jpg",
+      "w": 1600,
+      "h": 1066,
+      "orig": "photo_2026-12-02 20.47.53.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-17.jpg",
+      "w": 1600,
+      "h": 1066,
+      "orig": "photo_2026-12-02 20.47.54.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-18.jpg",
+      "w": 1600,
+      "h": 1066,
+      "orig": "photo_2026-12-02 20.47.55.jpeg",
+      "layout": "wide"
+    },
+    {
+      "file": "assets/real/photo/photo-19.jpg",
+      "w": 1600,
+      "h": 1066,
+      "orig": "photo_2026-12-02 20.47.56.jpeg",
+      "layout": "wide"
+    }
+  ]
+}
