@@ -1107,16 +1107,23 @@ textarea {
 }
 
 .interlude__badges a {
-  padding: 13px 0;
-  font-size: 13px;
-  letter-spacing: 0.04em;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  font-family: var(--font-serif);
+  font-size: clamp(20px, 2vw, 26px);
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
   border-bottom: 1px solid rgba(251, 248, 240, 0.25);
-  transition: opacity 200ms ease, border-color 200ms ease;
+  transition: opacity 200ms ease, border-color 200ms ease, transform 220ms var(--ease);
 }
 
 .interlude__badges a:hover {
   border-bottom-color: var(--bg-ivory);
-  opacity: 0.85;
+  transform: translateX(6px);
 }
 
 /* ==========================================================================
